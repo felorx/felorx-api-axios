@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **body** | **string** |  | [optional] [default to undefined]
 **url** | **string** |  | [optional] [default to undefined]
 **felorxId** | **string** |  | [optional] [default to undefined]
+**senderId** | **string** |  | [optional] [default to undefined]
 **creatorId** | **string** |  | [optional] [default to undefined]
 **app** | **string** |  | [optional] [default to undefined]
 
@@ -24,6 +25,7 @@ const instance: CreatePushNotificationDto = {
     body,
     url,
     felorxId,
+    senderId,
     creatorId,
     app,
 };

@@ -1729,6 +1729,7 @@ export interface CreatePushNotificationDto {
     'body'?: string | null;
     'url'?: string | null;
     'felorxId'?: string | null;
+    'senderId'?: string | null;
     'creatorId'?: string | null;
     'app'?: string | null;
 }
