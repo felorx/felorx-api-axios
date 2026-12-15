@@ -429,9 +429,10 @@ export type AppPlatform = typeof AppPlatform[keyof typeof AppPlatform];
 
 export const AppPriceNaming = {
     Free: 'Free',
-    Premium: 'Premium',
     Pro: 'Pro',
-    Enterprise: 'Enterprise'
+    Max: 'Max',
+    Ultra: 'Ultra',
+    Business: 'Business'
 } as const;
 
 export type AppPriceNaming = typeof AppPriceNaming[keyof typeof AppPriceNaming];
